@@ -17,11 +17,11 @@ I build production REST APIs, data pipelines and LLM-powered features: tool call
 
 ### 🧰 Tech
 
-**Backend:** Node.js · Express · TypeScript · Python · REST · JWT/RBAC · Socket.io
-**AI:** OpenAI API · LangChain · LangGraph · RAG · Embeddings · Vector search · MCP
-**Data:** PostgreSQL · MySQL · MongoDB · Redis · Prisma · Sequelize
-**Cloud & ops:** AWS (EC2, S3, Textract, Comprehend) · Nginx · PM2 · Linux
-**Frontend:** React · Redux Toolkit · Tailwind CSS
+- **Backend:** Node.js · Express · TypeScript · Python · REST · JWT/RBAC · Socket.io
+- **AI:** OpenAI API · LangChain · LangGraph · RAG · Embeddings · Vector search · MCP
+- **Data:** PostgreSQL · MySQL · MongoDB · Redis · Prisma · Sequelize
+- **Cloud & ops:** AWS (EC2, S3, Textract, Comprehend) · Nginx · PM2 · Linux
+- **Frontend:** React · Redux Toolkit · Tailwind CSS
 
 ### 🌱 Learning now
 
